@@ -1,0 +1,7 @@
+version: '3'
+services:
+  myfirstservice:
+    image: alpine
+    restart: always
+    container_name: myAlpine
+    entrypoint: ps aux

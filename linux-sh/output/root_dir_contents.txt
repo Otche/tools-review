@@ -1,0 +1,10 @@
+Bureau
+Documents
+gnome-terminal
+Images
+Modèles
+Musique
+Public
+snap
+Téléchargements
+Vidéos

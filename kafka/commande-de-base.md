@@ -1,0 +1,8 @@
+- kafka V3 : 
+    - run zookiper : ./kafka_2.12-3.2.0/bin/zookeeper-server-start.sh kafka_2.12-3.2.0/config/zookeeper.properties > /dev/null 2>&1 &
+    - run kafka : ./kafka_2.12-3.2.0/bin/kafka-server-start.sh ./kafka_2.12-3.2.0/config/server.properties > /dev/null 2>&1 &
+    - create topic : ./bin/kafka-topics.sh --create --topic test-topic --bootstrap-server localhost:9092 --replication-factor 1 --partitions 1
+    - list topics : ./bin/kafka-topics.sh --bootstrap-server localhost:9092 --list
+    - list topic details : ./bin/kafka-topics.sh --bootstrap-server localhost:9092 --describe test-topic
+    - run produicer : ./bin/kafka-console-producer.sh --bootstrap-server  localhost:9092 --topic test-topic 
+    - run consumer: ./bin/kafka-console-consumer.sh --bootstrap-server localhost:9092 --topic test-topic

@@ -204,9 +204,9 @@ Link [tutorial point](https://www.tutorialspoint.com/unix/unix-regular-expressio
   ```
 
 - other class char :
-  - \[[:alnum:]] : alpha numeric
-  - \[[:alpha:]] : alphabetic
-  - \[[:blank:]] : white char .....
+  - `[[:alnum:]]` : alpha numeric
+  - `[[:alpha:]]` : alphabetic
+  - `[[:blank:]]` : white char .....
   - Others [tutorial point](https://www.tutorialspoint.com/unix/unix-regular-expressions.htm).
 
 # Aampersand Referencing (&)
@@ -313,18 +313,4 @@ grep x$ ./input/file.txt
 
 ```
 grep -E 'x$|^u' ./input/file.txt
-```
-
-# Sytem managing
-
-#### Show disk space usage in kilobytes
-
-```
-df -k
-```
-
-#### Disk usage command
-
-```
-du /etc
 ```

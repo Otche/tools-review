@@ -1,3 +1,4 @@
+#!/bin/bash  
 NAME[0]="Amine"
 NAME[1]="Madjid"
 NAME[2]="Lyes"
